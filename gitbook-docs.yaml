@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Bookshop Tutorial
+  structure:
+    - type: space
+      key: space-bookshop-tutorial
+      title: XOOPS Bookshop Tutorial
+      path: bookshop-tutorial
+      default: true
+      content:
+        directory: ./
